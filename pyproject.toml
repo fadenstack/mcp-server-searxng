@@ -24,7 +24,7 @@ mcp-searxng = "mcp_server.cli.main:cli"
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.3",
+    "pytest>=9.0.3",
     "anyio[trio]>=4.8",
     "pytest-anyio>=0.0.0",
     "httpx>=0.28",
